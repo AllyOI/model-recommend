@@ -1,0 +1,9 @@
+# Self-Assessment Essay: Aditya Pawar
+
+**Project:** Model Recommend (Concentrate AI) · **Team:** Allison Oh, Aditya Pawar · **CS5001, Fall 2026**
+
+**What I contributed.** I led the technical design this semester. I wrote D0 through D2, the requirements document and the technical specification, and I built the planning documents with Allison. The design choices I'm responsible for include the client-server structure with a short pipeline in one server, the run lifecycle in which a brief starts a run instead of holding a request open, and the per-vendor rate-limit handling in the dispatch algorithm. Outside the course design, I built a gateway benchmark that compares Concentrate AI with OpenRouter on speed, cost, reliability and answer quality. It now runs on a schedule and gives the project real data to start from.
+
+**What I learned.** The biggest lesson was that a design is only as good as its consistency. The peer review caught places where D0 still said one thing and D2 another, and fixing those made the traceability matrix complete rather than mostly complete. I also learned to write requirements as numbers someone can check: "redact sensitive text" became "remove 100% of seeded emails and phone numbers", and "keep spend low" became a cap on vendor calls per run. Working with an industry stakeholder taught me to separate what the company needs, like explainable recommendations and vendor-term compliance, from what is merely interesting to build.
+
+**What I would do differently.** I didn't keep my design notebook week by week, so I had to reconstruct it at the end. Next semester I'll log hours and decisions every week and minute our team meetings. I also put most of the early design effort into the pipeline and too little into the hardest question: how a customer's usage data turns into a confident recommendation. That is now the least certain part of the design, and resolving it is my first task before the walking skeleton in January.
