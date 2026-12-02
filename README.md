@@ -1,7 +1,7 @@
 # Model Recommend: Final Design Report
 
 **CS5001 Senior Design, Fall 2026 · University of Cincinnati**
-**Team:** Allison Oh, Aditya Pawar · **Advisors:** Dr. Jillian Aurisano (Faculty), Todd Liebermann (Concentrate AI)
+**Team:** Allison Oh, Aditya Pawar · **Advisors:** Dr. Jillian Aurisano (Faculty), Todd Lieberman (Concentrate AI)
 **Repository:** https://github.com/AllyOI/model-recommend · **Release tag:** `cs5001-final`
 
 This README is the team's final design report. Each section summarizes one part of the semester's work and links to the full document, which is one click away.
@@ -28,7 +28,7 @@ This README is the team's final design report. Each section summarizes one part 
 | Team member | Allison Oh (BS Computer Science) | ohao@mail.uc.edu |
 | Team member | Aditya Pawar (BS Computer Science) | pawarat@mail.uc.edu |
 | Faculty advisor | Dr. Jillian Aurisano, Department of Computer Science, UC | aurisajm@ucmail.uc.edu |
-| Industry advisor | Todd Liebermann, Concentrate AI | via Concentrate AI |
+| Industry advisor | Todd Lieberman, Concentrate AI | via Concentrate AI |
 
 **Abstract** (369 ASCII characters):
 

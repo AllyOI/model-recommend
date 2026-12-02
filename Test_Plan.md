@@ -44,7 +44,7 @@
 - **Product managers** (US-01, US-02): usability sessions for NFR-11 with 5 first-time users, run first on staging and again in the pilot with Concentrate AI product managers.
 - **Solutions engineer and advisor** (US-01, CON-03): ranking validation TC-01.5, where a Concentrate AI solutions engineer ranks the same candidates by hand and we compare.
 - **IT security reviewer** (US-04): NFR-12 session, if built.
-- **Todd Liebermann** (CON-04): sign-off on reasoning wording (TC-29) and the M4 demo.
+- **Todd Lieberman** (CON-04): sign-off on reasoning wording (TC-29) and the M4 demo.
 - **Jillian Aurisano**: reviews this plan and the M6 test report.
 
 **Model-based parts.** The quality grade comes from an LLM grader call, so ranking has run-to-run noise. Variables: brief, approved model set, prompts per model (5). Metrics: top-ranked model and fit score. Trials: 5 identical runs per brief on staging. Tolerance: the same top-1 model in at least 4 of 5 trials and a fit-score standard deviation of at most 5 points per model (TC-01.6).
@@ -216,7 +216,7 @@ All cases use the seeded data in Section 5 (client companies Acme, Beta, Gamma; 
 | TC-27.2 | Restart mid-run (NFR-15, failure) | Kill the server 20 s into a run; restart. | Run `failed` with `run_interrupted` ≤ 30 s after startup. | Not Run |
 | TC-27.3 | No stuck runs (NFR-15) | After TC-27.2, count runs in `queued` or `dispatching`. | 0. | Not Run |
 | TC-28.1 | Notification retry (NFR-16, Could) | Point email at a failing stub; queue one notification. | 5 retries at 30/60/120/240/480 s, then `failed`; a duplicate key adds no row. | Not Run |
-| TC-29.1 | Reasoning wording (CON-04; Allison, Todd Liebermann) | Generate 50 reasoning strings from varied briefs; scan for the banned list ("better than", "beats", "best model", vendor-vs-vendor wording); Todd reviews. | 0 banned phrases; Todd signs off. | Not Run |
+| TC-29.1 | Reasoning wording (CON-04; Allison, Todd Lieberman) | Generate 50 reasoning strings from varied briefs; scan for the banned list ("better than", "beats", "best model", vendor-vs-vendor wording); Todd reviews. | 0 banned phrases; Todd signs off. | Not Run |
 
 **Constraint coverage.** CON-01: TC-11, TC-13, TC-19. CON-02: TC-04, TC-20, TC-21. CON-03: TC-02, TC-01.5. CON-04: TC-12.3, TC-29. CON-05 has no test case; it is checked at milestone reviews.
 
@@ -292,4 +292,4 @@ Unit and integration tests run on every push during sprints; system and acceptan
 - [ ] Every Section 3 metric has a recorded measured value.
 - [ ] The test report, Requirements Document, Technical Specification and this plan are at matching versions.
 - [ ] 0 open Sev 1 or Sev 2 defects; open Sev 3 and 4 issues are listed in the handoff.
-- [ ] Jillian Aurisano and Todd Liebermann have signed off on the M6 test report.
+- [ ] Jillian Aurisano and Todd Lieberman have signed off on the M6 test report.

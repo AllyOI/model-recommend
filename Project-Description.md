@@ -7,7 +7,7 @@ Model Recommend
 
 # Advisor
 - Jillian Aurisano *(Department of Computer Science, aurisajm@ucmail.uc.edu)*
-- Todd Liebermann *(Concentrate AI)*
+- Todd Lieberman *(Concentrate AI)*
 
 # Project Topic Area
 AI model recommender

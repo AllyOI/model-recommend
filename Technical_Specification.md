@@ -2,7 +2,7 @@
 
 **Project:** Model Recommend (Concentrate AI)
 **Team:** Allison Oh, Aditya Pawar
-**Advisors:** Jillian Aurisano (Department of Computer Science), Todd Liebermann (Concentrate AI)
+**Advisors:** Jillian Aurisano (Department of Computer Science), Todd Lieberman (Concentrate AI)
 **Document version:** 1.1 (2026-11-04)
 **Traces to:** *Requirements_Document.md* **v1.0 (2026-10-29)**. Every REQ, NFR and CON ID below refers to that version.
 
@@ -215,13 +215,13 @@ Design Component names the D0 component and the D1 or D2 element. Status: **Desi
 
 ## 7. Advisor Review
 
-**Status: requested, not yet held.** This assignment is due on 2026-10-30, one day after both drafts were completed, so the three-day lead time for advisor review was not possible. Both drafts and this matrix are being sent to Jillian Aurisano and Todd Liebermann on 2026-10-29 with a request for a meeting in the week of 2026-11-02.
+**Status: requested, not yet held.** This assignment is due on 2026-10-30, one day after both drafts were completed, so the three-day lead time for advisor review was not possible. Both drafts and this matrix are being sent to Jillian Aurisano and Todd Lieberman on 2026-10-29 with a request for a meeting in the week of 2026-11-02.
 
 **Agenda for the meeting.**
 
 1. Walk through the traceability matrix (Section 6), especially the five *In progress* rows.
 2. Decide OQ-01 (fewer than 3 models), OQ-02 (two 429s) and OQ-07 (scoring weights).
-3. Todd Liebermann: OQ-03 (alert threshold), OQ-04 (identity provider), OQ-06 (vendor terms).
+3. Todd Lieberman: OQ-03 (alert threshold), OQ-04 (identity provider), OQ-06 (vendor terms).
 4. Check that the Must set (10 of 28) is a realistic MVP for M4.
 
 **Record (to be completed after the meeting).**

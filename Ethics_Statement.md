@@ -29,7 +29,7 @@ Every item below crosses an arrow on the D0 to D2 diagrams (I1–I7, Fig D2-1 to
 
 - **DB:** Concentrate AI's managed PostgreSQL 16, encrypted at rest by the provider, reached only over TLS by the Server's database role.
 - **Server role:** the API service account. No team member queries production data directly after M7.
-- **Proposed** retention periods have not yet been decided by the team. Allison Oh and Aditya Pawar confirm them with Todd Liebermann by M0 (2027-01-20), and a scheduled deletion job enforces them (task T4).
+- **Proposed** retention periods have not yet been decided by the team. Allison Oh and Aditya Pawar confirm them with Todd Lieberman by M0 (2027-01-20), and a scheduled deletion job enforces them (task T4).
 
 | Data item | Source | Purpose | Consent | Storage | Access | Retention |
 |---|---|---|---|---|---|---|
