@@ -3,6 +3,8 @@
 **Project:** Model Recommend (Concentrate AI)
 **Team:** Allison Oh, Aditya Pawar
 
+**Revision (2026-12-02):** Interface rows I1, I3 and I4 were updated to match D2 and the Technical Specification v1.1, closing D2 gaps G5, G2 and G1 (peer review item MV-01): `budget` is USD per 1,000 requests, vendors return token counts and the Server computes cost, and the Report Store is reached over the PostgreSQL wire protocol with TLS. The diagrams are unchanged.
+
 ## 1. Title, Goal Statement, and Conventions
 
 **Title:** Model Recommend — D0 High-Level Design
@@ -34,10 +36,10 @@ The diagram shows three components the team builds — Recommendation Client, Re
 
 | ID | From ↔ To | Input (named, typed) | Output (named, typed) | Format | Protocol | On error | Handled by |
 |---|---|---|---|---|---|---|---|
-| I1 | Actor ↔ Recommendation Client | Form fields: `budget` (USD), `latency_ms` (integer), `task_description` (string) | Rendered shortlist view (model names, fit reasoning) | HTML form / rendered page | In-browser UI (not a network API) | Inline field validation in the browser before the form can submit to I2. | Recommendation Client |
+| I1 | Actor ↔ Recommendation Client | Form fields: `budget` (USD per 1,000 requests), `latency_ms` (integer), `task_description` (string) | Rendered shortlist view (model names, fit reasoning) | HTML form / rendered page | In-browser UI (not a network API) | Inline field validation in the browser before the form can submit to I2. | Recommendation Client |
 | I2 | Recommendation Client ↔ Recommendation Server | `project_brief` {budget: number, latency_ms: integer, task_description: string} | `shortlist_response` {models: array of {name, fit_score, reasoning}} | JSON | REST over HTTPS | Server returns HTTP 400 with a field-level message; Client displays it inline and does not resubmit automatically. | Recommendation Server |
-| I3 | Recommendation Server ↔ Recommendation LLM *(external)* | `sample_prompt` {prompt_text: string (sanitized), max_tokens: integer} | `vendor_response` {latency_ms: integer, cost_usd: number, completion_text: string} | JSON over HTTPS | REST (HTTPS, vendor-specific auth) | On a rate-limit error, the Server pauses that vendor and marks it "delayed" rather than failing the whole request; on any other error it retries once, then marks that vendor "unavailable" for this run. | Recommendation Server |
-| I4 | Recommendation Server ↔ Report Store | `store_request` {client_id, models, generated_at} or `report_request` {client_id, report_id} | `store_ack` {report_id, status} or `report_data` {models, generated_at} | JSON | Internal RPC (HTTPS) | If the write fails, the Server retries once, then returns the shortlist to the Client marked "not yet saved" instead of silently losing it. | Report Store |
+| I3 | Recommendation Server ↔ Recommendation LLM *(external)* | `sample_prompt` {prompt_text: string (sanitized), max_tokens: integer} | `vendor_response` {latency_ms: integer, input_tokens: integer, output_tokens: integer, completion_text: string}; the Server computes `cost_usd` from the Model's prices | JSON over HTTPS | REST (HTTPS, vendor-specific auth) | On a rate-limit error, the Server pauses that vendor and marks it "delayed" rather than failing the whole request; on any other error it retries once, then marks that vendor "unavailable" for this run. | Recommendation Server |
+| I4 | Recommendation Server ↔ Report Store | `store_request` {client_id, models, generated_at} or `report_request` {client_id, report_id} | `store_ack` {report_id, status} or `report_data` {models, generated_at} | SQL rows | PostgreSQL wire protocol over TLS | If the write fails, the Server retries once, then returns the shortlist to the Client marked "not yet saved" instead of silently losing it. | Report Store |
 
 **Example payload (I3 request, Server → a vendor LLM):**
 
@@ -53,7 +55,8 @@ The diagram shows three components the team builds — Recommendation Client, Re
 ```json
 {
   "latency_ms": 842,
-  "cost_usd": 0.0031,
+  "input_tokens": 212,
+  "output_tokens": 48,
   "completion_text": "The customer's login fails after a password reset..."
 }
 ```
