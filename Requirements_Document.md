@@ -163,7 +163,7 @@ CON-01–CON-04 come from the Week 3 *Constraints_Essay.md*; CON-05 comes from t
 | ID | Question | Affects | Owner | Due |
 |---|---|---|---|---|
 | OQ-01 | AC-01.1 asks for at least 3 models, but a run can return fewer when vendors fail (D2 gap G3). Amend the criterion, or keep the gap? | REQ-01, NFR-05 | Allison Oh | 2026-11-06 |
-| OQ-02 | UC-01's exception flow says "more than 2" consecutive 429s; AC-01.3 and REQ-06 say 2. Confirm 2 and correct the use case. | REQ-06 | Allison Oh | 2026-11-06 |
+| OQ-02 | UC-01's exception flow said "more than 2" consecutive 429s; AC-01.3 and REQ-06 say 2. **Resolved 2026-12-02:** 2 confirmed; UC-01 corrected. | REQ-06 | Allison Oh | 2026-11-06 |
 | OQ-03 | Is 10% remaining requests the right warning threshold for operators? | REQ-10 | Aditya Pawar (with the Concentrate AI platform operator) | 2026-12-04 |
 | OQ-04 | Which identity provider, and how are roles assigned to users? | NFR-08 | Aditya Pawar (with Todd Liebermann) | 2026-12-04 |
 | OQ-05 | Is the rule-based sanitizer enough, or do we adopt a PII-detection library? | NFR-09 | Aditya Pawar | 2027-01-20 |

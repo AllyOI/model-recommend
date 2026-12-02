@@ -77,7 +77,7 @@ I = Independent, N = Negotiable, V = Valuable, E = Estimable, S = Small, T = Tes
 
 **Alternate flow (solutions engineer review):** After step 7, before the product manager sees the shortlist, a Concentrate AI solutions engineer may open the same shortlist, annotate or reorder up to two entries, and release it; the product manager then resumes at step 8 with the annotated version.
 
-**Exception flow (vendor rate limit):** During step 4 or 5, if a vendor API returns a rate-limit error for more than 2 consecutive requests, the system pauses requests to that vendor for at least 60 seconds, marks that vendor "delayed" in the in-progress shortlist, and continues benchmarking the remaining vendors rather than failing the whole run.
+**Exception flow (vendor rate limit):** During step 4 or 5, if a vendor API returns a rate-limit error on 2 consecutive requests, the system pauses requests to that vendor for at least 60 seconds, marks that vendor "delayed" in the in-progress shortlist, and continues benchmarking the remaining vendors rather than failing the whole run.
 
 **Postcondition:** A recommendation report naming the selected model and its justification is stored on the client's account, and the vendor API usage log is updated with the calls made during the run.
 
