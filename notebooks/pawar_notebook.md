@@ -18,7 +18,7 @@
 - **Blockers:** Needed a faculty advisor and confirmation from Concentrate AI.
 
 ## Week 3 (Sep 10 to 16): Advisor selection *(reconstructed)*
-- **Worked on:** Asked Todd Liebermann at Concentrate AI to be the industry advisor; Allison secured Dr. Aurisano as faculty advisor.
+- **Worked on:** Asked Todd Lieberman at Concentrate AI to be the industry advisor; Allison secured Dr. Aurisano as faculty advisor.
 - **Decisions:** Two advisors, one faculty and one industry.
 - **Hours:** 2
 - **Blockers:** Waiting on advisor confirmations.

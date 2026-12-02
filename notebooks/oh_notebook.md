@@ -21,7 +21,7 @@
 
 ## Week 3 (Sep 10 to 16): Advisor selection *(reconstructed)*
 - **Worked on:** Contacted Dr. Aurisano; added the advisors to the project description (commit Sep 14).
-- **Decisions:** Dr. Aurisano as faculty advisor, Todd Liebermann as industry advisor.
+- **Decisions:** Dr. Aurisano as faculty advisor, Todd Lieberman as industry advisor.
 - **Hours:** 3
 - **Blockers:** None.
 
