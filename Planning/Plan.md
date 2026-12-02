@@ -2,7 +2,7 @@
 
 **Project:** Model Recommend (Concentrate AI)
 **Team:** Allison Oh, Aditya Pawar
-**Advisors:** Jillian Aurisano (Department of Computer Science), Todd Liebermann (Concentrate AI)
+**Advisors:** Jillian Aurisano (Department of Computer Science), Todd Lieberman (Concentrate AI)
 
 This package covers Assignment #5 (Task Lists) and Assignment #6 (Milestones, Timeline, and Effort Matrix). Every task uses the same ID, name and owner in the Task List, Table 1, Table 2, the work breakdown structure and the risk register. Module names come from *Project-Description.md* and *Design_Diagrams* D0–D2.
 
@@ -51,12 +51,12 @@ Course deliverables come first (dates from Canvas, all due 11:59 PM Eastern); in
 | A13 | Team Oral Presentation, Recorded Video, and Peer Reviews | Nov 18, 2026 | Planned | Team can present the design and plan | Presentation delivered; peer reviews | Instructor, peers |
 | A14 | Design Report, Design Notebook, and Team and Self Assessment | Dec 2, 2026 | Planned | Complete Fall design record; Week 14 report reproduces Tables 1 and 2 | Submitted and graded | Instructor |
 | A15 | Project Advisor Assessments | Dec 8, 2026 | Planned | Advisors' assessment of the team | Advisor forms submitted | Advisors |
-| MI-1 | Development environment ready | Dec 4, 2026 | Planned | Keys, IdP tenant and hosting work (T1); vendor research memo with prices, headers and terms (T2) | A test call to each vendor succeeds from the hosted container; memo in repo | Aditya Pawar; Todd Liebermann confirms access |
+| MI-1 | Development environment ready | Dec 4, 2026 | Planned | Keys, IdP tenant and hosting work (T1); vendor research memo with prices, headers and terms (T2) | A test call to each vendor succeeds from the hosted container; memo in repo | Aditya Pawar; Todd Lieberman confirms access |
 | M0 | CI and configuration deployed | Jan 20, 2027 | Planned | CI runs tests on every push; config and logging live on the host (T4) | Green CI run; a startup log line in the platform | Allison Oh |
 | **M1** | **Walking skeleton** | Jan 29, 2027 | Planned | Authenticated request reaches the Server and reads and writes the Report Store (T3, T4, T5) | Demo: sign in, call a test endpoint, row written and read back | Both members; advisor review |
 | M2 | Real vendor benchmarks logged | Feb 16, 2027 | Planned | A1 sends prompts to both vendors with per-vendor limits; every call in VendorCall with cost (T6, T7) | Run log shows calls, tokens and cost for 2 vendors; a forced 429 pauses one vendor | Aditya Pawar; Allison reviews |
 | M3 | Ranked shortlist through the API | Mar 9, 2027 | Planned | E1 → run → E5 returns a scored, reasoned shortlist (US-01, US-02) (T8, T9) | Scripted API run on 3 briefs; scores 0–100; result in under 90 s | Both members |
-| **M4** | **MVP advisor demo** | Mar 25, 2027 | Planned | A product manager can submit a brief and read the shortlist in the Client (T12) | Live demo to advisors | Jillian Aurisano, Todd Liebermann |
+| **M4** | **MVP advisor demo** | Mar 25, 2027 | Planned | A product manager can submit a brief and read the shortlist in the Client (T12) | Live demo to advisors | Jillian Aurisano, Todd Lieberman |
 | M5 | Feature complete | Apr 10, 2027 | Planned | Vendor approval, review, selection and notifications work (US-03, US-04, US-05) (T10, T11, T13) | Walk-through of UC-01 alternate flow and UC-02 | Both members; advisor review |
 | **M6** | **Validation complete** | Apr 28, 2027 | Planned | All acceptance criteria pass; AC-01.1 met under real load (T14, T15) | Test report with pass/fail per AC and EC | Allison Oh (tests), Aditya Pawar (load); advisors sign off |
 | **M7** | **Final presentation and handoff to Concentrate AI** | Apr 30, 2027 (assumed) | Planned | Working system and documentation handed over | Final presentation; repository handed to Concentrate AI | Instructor, advisors |
