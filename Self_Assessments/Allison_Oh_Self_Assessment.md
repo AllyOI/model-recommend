@@ -2,10 +2,8 @@
 
 **Project:** Model Recommend (Concentrate AI) · **Team:** Allison Oh, Aditya Pawar · **CS5001, Fall 2026**
 
-> **DRAFT for Allison to rewrite in her own words.** Aditya left this outline on Dec 2, 2026 so the report's links work. Allison: replace the bracketed prompts with your own essay and remove this box before the final commit.
+**What I contributed.** As coordinator and documentation owner, I tracked deadlines throughout the semester and ensured that assignments were turned in on time. Documentation-wise, I proofread our submissions before they were committed and submitted. As test lead, I took care of the Test and Validation Plan and the test cases for the Report Store, Client, Notifications, and Configuration. For our presentation, I created the overall structure and information that needed to be in it, as well as participated in its recording. I also managed communication with our advisor Dr. Aurisano throughout the semester for our assignments that required her input. 
 
-**What I contributed.** [As Coordinator and Documentation Owner: tracking deadlines and keeping submissions consistent. As test lead: the Test and Validation Plan and the test cases for the Report Store, Client, Notifications and Configuration. The presentation deck structure, the advisor review and the recorded presentation.]
+**What I learned.** I learned more about working in the industry as a part of our project's sponsor Concentrate AI. Consistent check-ins were crucial with teammates and full transparency was key to keep everyone on the same page. I also learned more about keeping up with requirements by making them clear to everyone on the team and accessible at all times.
 
-**What I learned.** [What you learned about requirements, testing or working with an industry stakeholder this semester.]
-
-**What I would do differently.** [One thing you would change in how you worked or planned, and what you will do in CS 5002.]
+**What I would do differently.** I wish that our planning was more far ahead so we wouldn't have to rush each assignment that required more moving parts than we expected. I hope to keep at least two assignments ahead in CS5002. I also wish that we spent more time on the actual project instead of on assignments as part of CS5002. For next semester, we'll make sure that we hold consistent weekly meetings and set aside time to work on the assignments both together and independently.
