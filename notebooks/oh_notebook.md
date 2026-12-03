@@ -3,8 +3,6 @@
 **Project:** Model Recommend (Concentrate AI) · **Team:** Allison Oh, Aditya Pawar · **Course:** CS5001 Senior Design, Fall 2026
 **Roles (Team Contract):** Coordinator; Documentation Owner; Test lead for the Test and Validation Plan
 
-> **DRAFT for Allison to review.** Aditya prepared this draft on Dec 2, 2026 from the repository, the shared documents and the team's records. Allison: correct anything that's wrong, adjust the hours to your own estimates, and remove this box before the final commit.
-
 **Note on reconstruction.** Every entry below was **reconstructed on Dec 2, 2026** from dated documents and records, not written week by week. Hours are estimates. Weeks run Thursday to Wednesday, ending on that week's due date. Most files were committed from Aditya's account through the GitHub web uploader, so commits alone understate this work.
 
 ## Week 1 (Aug 27 to Sep 2): Professional biography *(reconstructed)*
@@ -95,4 +93,4 @@
 
 **Total hours (Weeks 1 to 14): 73**
 
-**Summary.** *(Allison to write: two or three sentences on your contributions this semester and what you would do differently.)*
+**Summary.** Overall, worked on keeping up with assignments assigned by CS5001. I managed the test plan and our team, keeping things on schedule with the timeline. I contributed toward our presentation and communication amongst our team members and advisors mostly. I hope to spend more time on the actual project next semester.
